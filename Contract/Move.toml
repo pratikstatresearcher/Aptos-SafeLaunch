@@ -1,0 +1,9 @@
+[package]
+name = "safelaunch"
+version = "1.0.0"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "main" }
+
+[addresses]
+safelaunch = "0xc028820164e4e74e4573ee0854599acbba5aba6662c167072b026bc78c0259b2"
